@@ -1,27 +1,37 @@
 [
   {
     "id": 1,
-    "name": "Дитяча ігрова кухня (рожева)",
-    "price": 450,
-    "status": "вживане, гарний стан",
-    "description": "Чудова кухня для маленької шеф-кухарки. У комплекті є кілька аксесуарів. Всі дверцята працюють.",
-    "category": "іграшки",
+    "name": "Божа корівка (каталка)",
+    "price": 200,
+    "status": "майже нова",
+    "description": "Яскрава іграшка для малюків.",
+    "category": "ігри",
     "images": [
-      "photo1_front.jpg",
-      "photo1_side.jpg",
-      "photo1_back.jpg"
+      "/images/ladybug/1.jpg",
+      "/images/ladybug/2.jpg"
     ]
   },
   {
     "id": 2,
-    "name": "Настільна гра-пазл",
+    "name": "Тєлєжка, каталка для малюків",
     "price": 120,
     "status": "майже нова",
-    "description": "Повний набір, коробка трохи потерта, але всі деталі на місці. Розвиває логіку.",
+    "description": "Відмінна якість, дуже подобоється дітям",
     "category": "ігри",
     "images": [
-      "game_main.jpg",
-      "game_details.jpg"
+      "/images/cart/1.jpg",
+      "/images/cart/2.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "горщик",
+    "price": 120,
+    "status": "майже нова",
+    "description": "Незамінна дрібниця в делікатних справах",
+    "category": "ігри",
+    "images": [
+      "/images/pot/1.jpg"
     ]
   }
 ]
